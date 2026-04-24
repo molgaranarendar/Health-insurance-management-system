@@ -1,0 +1,9 @@
+com\healthinsurance\eligibility\dto\EligibilityResponse.class
+com\healthinsurance\eligibility\dto\MemberDto.class
+com\healthinsurance\eligibility\controller\EligibilityController.class
+com\healthinsurance\eligibility\controller\GlobalExceptionHandler.class
+com\healthinsurance\eligibility\client\MemberClient.class
+com\healthinsurance\eligibility\dto\PlanDto.class
+com\healthinsurance\eligibility\service\EligibilityService.class
+com\healthinsurance\eligibility\client\PlanClient.class
+com\healthinsurance\eligibility\EligibilityServiceApplication.class

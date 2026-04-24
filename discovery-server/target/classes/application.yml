@@ -1,0 +1,21 @@
+server:
+  port: 8762
+
+spring:
+  application:
+    name: discovery-server
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+  server:
+    # Enable self-preservation mode (default: true)
+    enable-self-preservation: false
+    # Expected client renewal rate per minute
+    renewal-percent-threshold: 0.85
+    # How often to check for expired instances (in milliseconds)
+    eviction-interval-timer-in-ms: 30000
+    # How long to wait for client renewal before expiring (in milliseconds)
+    # Default is 90 seconds, reducing to 30 seconds for faster detection
+    response-cache-update-interval-ms: 30000

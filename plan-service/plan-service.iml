@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id="plan-service" external.linked.project.path="$MODULE_DIR$/plan-service" external.root.project.path="$MODULE_DIR$" external.system.id="MAVEN" type="JAVA_MODULE" version="4">
+  <component name="AdditionalModuleElements">
+    <content url="file://$MODULE_DIR$/plan-service">
+      <sourceFolder url="file://$MODULE_DIR$/plan-service/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/plan-service/src/main/resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/plan-service/src/test/java" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/plan-service/target" />
+    </content>
+  </component>
+  <component name="FacetManager">
+    <facet type="Spring" name="Spring">
+      <configuration />
+    </facet>
+  </component>
+</module>

@@ -1,0 +1,6 @@
+com\healthinsurance\claims\repository\ClaimRepository.class
+com\healthinsurance\claims\controller\ClaimController.class
+com\healthinsurance\claims\model\Claim.class
+com\healthinsurance\claims\controller\GlobalExceptionHandler.class
+com\healthinsurance\claims\service\ClaimService.class
+com\healthinsurance\claims\ClaimsServiceApplication.class

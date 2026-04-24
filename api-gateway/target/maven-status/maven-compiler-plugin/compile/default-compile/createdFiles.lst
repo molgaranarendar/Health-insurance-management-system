@@ -1,0 +1,4 @@
+com\healthinsurance\gateway\config\RoutesConfig.class
+com\healthinsurance\gateway\filter\JwtValidationGatewayFilter$Config.class
+com\healthinsurance\gateway\ApiGatewayApplication.class
+com\healthinsurance\gateway\filter\JwtValidationGatewayFilter.class

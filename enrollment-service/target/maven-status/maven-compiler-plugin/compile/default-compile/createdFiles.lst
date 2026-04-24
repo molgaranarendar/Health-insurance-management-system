@@ -1,0 +1,8 @@
+com\healthinsurance\enrollment\client\EligibilityClient.class
+com\healthinsurance\enrollment\repository\EnrollmentRepository.class
+com\healthinsurance\enrollment\EnrollmentServiceApplication.class
+com\healthinsurance\enrollment\model\Enrollment.class
+com\healthinsurance\enrollment\controller\GlobalExceptionHandler.class
+com\healthinsurance\enrollment\controller\EnrollmentController.class
+com\healthinsurance\enrollment\service\EnrollmentService.class
+com\healthinsurance\enrollment\client\MemberClient.class

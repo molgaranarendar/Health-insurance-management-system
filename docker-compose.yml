@@ -1,0 +1,61 @@
+version: "3.8"
+
+services:
+
+  discovery-server:
+    build: ./discovery-server
+    ports:
+      - "8762:8762"
+
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - "8080:8080"
+    depends_on:
+      - discovery-server
+
+  auth-service:
+    build: ./auth-service
+    ports:
+      - "8081:8081"
+    depends_on:
+      - discovery-server
+
+  member-service:
+    build: ./member-service
+    ports:
+      - "8082:8082"
+    depends_on:
+      - discovery-server
+
+  plan-service:
+    build: ./plan-service
+    ports:
+      - "8083:8083"
+    depends_on:
+      - discovery-server
+
+  eligibility-service:
+    build: ./eligibility-service
+    ports:
+      - "8084:8084"
+    depends_on:
+      - discovery-server
+      - member-service
+      - plan-service
+
+  enrollment-service:
+    build: ./enrollment-service
+    ports:
+      - "8085:8085"
+    depends_on:
+      - discovery-server
+      - member-service
+
+  claims-service:
+    build: ./claims-service
+    ports:
+      - "8086:8086"
+    depends_on:
+      - discovery-server
+      - member-service

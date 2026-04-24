@@ -1,0 +1,67 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: enrollment-service
+
+  datasource:
+    url: jdbc:h2:mem:enrollmentdb
+    driver-class-name: org.h2.Driver
+    username: root
+    password: root
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    defer-datasource-initialization: true
+
+  sql:
+    init:
+      mode: always
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-server:8762/eureka/
+    # Enable health check
+    healthcheck:
+      enabled: true
+    # Lease renewal interval (in seconds)
+    lease-renewal-interval-in-seconds: 10
+    # Lease expiration duration (in seconds)
+    lease-expiration-duration-in-seconds: 30
+    # Initial delay before first registration (in seconds)
+    initial-instance-info-replication-interval-seconds: 5
+    # Registry fetch interval (in seconds)
+    registry-fetch-interval-seconds: 10
+  instance:
+    # Instance ID format
+    instance-id: ${spring.application.name}:${server.port}
+    # Prefer IP address over hostname
+    prefer-ip-address: true
+    # Health check URL
+    health-check-url-path: /actuator/health
+    # Status page URL
+    status-page-url-path: /actuator/info
+    # Enable instance info replication
+    instance-info-replication-interval-seconds: 10
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.tool.schema: DEBUG

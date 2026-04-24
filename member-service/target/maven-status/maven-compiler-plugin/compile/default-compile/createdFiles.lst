@@ -1,0 +1,7 @@
+com\healthinsurance\member\config\DataLoader.class
+com\healthinsurance\member\model\Member.class
+com\healthinsurance\member\MemberServiceApplication.class
+com\healthinsurance\member\controller\MemberController.class
+com\healthinsurance\member\repository\MemberRepository.class
+com\healthinsurance\member\service\MemberService.class
+com\healthinsurance\member\controller\GlobalExceptionHandler.class
